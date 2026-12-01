@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WELCOME TO ASTERUM - Members</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap" rel="stylesheet"></noscript>
+  <!-- Korean pixel font for the member cards (if it does not load, a normal Korean font is used) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/galmuri@latest/dist/galmuri.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/galmuri@latest/dist/galmuri.css"></noscript>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="scroll-page">
+
+  <!-- Same night sky as the other pages -->
+  <canvas id="sky"></canvas>
+
+  <main class="page-screen">
+    <h1 class="page-title">멤버</h1>
+    <p class="page-sub">카드를 클릭하면 뒤집혀요. 뒷면의 점선 글자에 마우스를 올리거나 클릭해 보세요.</p>
+
+    <section class="member-grid">
+
+      <!-- Yejun -->
+      <div class="member-card" tabindex="0" role="button" aria-label="예준 카드 뒤집기">
+        <div class="card-inner">
+          <div class="card-face card-front">
+            <div class="photo"><span class="ph">Y</span><img data-photo="yejun" alt="예준"></div>
+            <div class="card-name">예준<div class="card-role">리더, 메인보컬, 프로듀서</div></div>
+          </div>
+          <div class="card-face card-back">
+            <h3>예준 (Yejun)</h3>
+            <dl>
+              <dt>이름</dt><dd>남예준</dd>
+              <dt>생일</dt><dd>2001년 9월 12일</dd>
+              <dt>포지션</dt><dd>리더, 메인보컬, 프로듀서</dd>
+              <dt>키</dt><dd>183cm</dd>
+              <dt>MBTI</dt><dd>ISFJ-T → ISTJ-T</dd>
+              <dt>상징</dt><dd>돌고래, 토끼, 파란색 하트, 블루베리</dd>
+            </dl>
+            <h4>스킬 소개</h4>
+            <ul>
+              <li>능력은 물이다. 입을 크게 벌리면 <span class="pop" data-media="yejun-bubbles" data-credit="출처: X · © VLAST" data-caption="예준의 능력: 입을 크게 벌리면 거품 방울이 생겨요" tabindex="-1" role="button">거품 방울</span>이 생기고, 허공에 물줄기로 흔적을 남길 수 있다.</li>
+            </ul>
+            <!-- Voice clip: fill data-youtube (link or video ID), data-start and data-end (seconds or m:ss).
+                 While data-youtube is empty, no button is shown. -->
+            <div class="voice" data-youtube="" data-start="" data-end="" data-title="예준의 목소리"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Noah -->
+      <div class="member-card" tabindex="0" role="button" aria-label="노아 카드 뒤집기">
+        <div class="card-inner">
+          <div class="card-face card-front">
+            <div class="photo"><span class="ph">N</span><img data-photo="noah" alt="노아"></div>
+            <div class="card-name">노아<div class="card-role">메인보컬, 프로듀서</div></div>
+          </div>
+          <div class="card-face card-back">
+            <h3>노아 (Noah)</h3>
+            <dl>
+              <dt>이름</dt><dd>한노아</dd>
+              <dt>생일</dt><dd>2001년 2월 10일</dd>
+              <dt>포지션</dt><dd>메인보컬, 프로듀서</dd>
+              <dt>키</dt><dd>179cm</dd>
+              <dt>MBTI</dt><dd>ISFJ-A (이전: ISTJ-A)</dd>
+              <dt>상징</dt><dd>알파카, 고양이, 보라색 하트, 레몬</dd>
+            </dl>
+            <h4>스킬 소개</h4>
+            <ul>
+              <li>능력은 마법이다. 웃을 때 얼굴에서 <span class="pop" data-media="noah-sparkle" data-credit="출처: X · © VLAST" data-caption="노아의 능력: 웃을 때 얼굴에서 빛이 반짝여요" tabindex="-1" role="button">빛이 반짝이고</span>, 윙크를 하면 효과음과 함께 <span class="pop" data-media="noah-heart" data-credit="출처: X · © VLAST" data-caption="노아의 능력: 윙크를 하면 작은 하트가 나와요" tabindex="-1" role="button">작은 하트</span>가 나온다.</li>
+            </ul>
+            <!-- Voice clip: fill data-youtube (link or video ID), data-start and data-end (seconds or m:ss).
+                 While data-youtube is empty, no button is shown. -->
+            <div class="voice" data-youtube="" data-start="" data-end="" data-title="노아의 목소리"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bamby -->
+      <div class="member-card" tabindex="0" role="button" aria-label="밤비 카드 뒤집기">
+        <div class="card-inner">
+          <div class="card-face card-front">
+            <div class="photo"><span class="ph">B</span><img data-photo="bamby" alt="밤비"></div>
+            <div class="card-name">밤비<div class="card-role">메인댄서, 보컬, 안무가</div></div>
+          </div>
+          <div class="card-face card-back">
+            <h3>밤비 (Bamby)</h3>
+            <dl>
+              <dt>이름</dt><dd>채봉구</dd>
+              <dt>생일</dt><dd>2002년 7월 15일</dd>
+              <dt>포지션</dt><dd>메인댄서, 보컬, 안무가</dd>
+              <dt>키</dt><dd>174cm</dd>
+              <dt>MBTI</dt><dd>INFP-T</dd>
+              <dt>상징</dt><dd>사슴, 다람쥐, 분홍색 하트, 복숭아</dd>
+            </dl>
+            <h4>스킬 소개</h4>
+            <ul>
+              <li>능력은 꽃이다. 양쪽 눈을 꾹 감았다 뜨면 얼굴 주변에 <span class="pop" data-media="bamby-flowers" data-credit="출처: X · © VLAST" data-caption="밤비의 능력: 눈을 꾹 감았다 뜨면 얼굴 주변에 꽃이 펴요" tabindex="-1" role="button">꽃이 핀다</span>.</li>
+            </ul>
+            <!-- Voice clip: fill data-youtube (link or video ID), data-start and data-end (seconds or m:ss).
+                 While data-youtube is empty, no button is shown. -->
+            <div class="voice" data-youtube="" data-start="" data-end="" data-title="밤비의 목소리"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Eunho -->
+      <div class="member-card" tabindex="0" role="button" aria-label="은호 카드 뒤집기">
+        <div class="card-inner">
+          <div class="card-face card-front">
+            <div class="photo"><span class="ph">E</span><img data-photo="eunho" alt="은호"></div>
+            <div class="card-name">은호<div class="card-role">메인래퍼, 보컬, 프로듀서</div></div>
+          </div>
+          <div class="card-face card-back">
+            <h3>은호 (Eunho)</h3>
+            <dl>
+              <dt>이름</dt><dd>도은호</dd>
+              <dt>생일</dt><dd>2003년 5월 24일</dd>
+              <dt>포지션</dt><dd>메인래퍼, 보컬, 프로듀서</dd>
+              <dt>키</dt><dd>184cm</dd>
+              <dt>MBTI</dt><dd>ENTP-A</dd>
+              <dt>상징</dt><dd>늑대, 강아지, 빨간색 하트, 사과</dd>
+            </dl>
+            <h4>스킬 소개</h4>
+            <ul>
+              <li>능력은 불이다. <span class="pop" data-media="eunho-fire" data-credit="출처: X · © VLAST" data-caption="은호의 능력: 오른손에 불을 피워요" tabindex="-1" role="button">오른손에 불을 피울 수 있고</span>, 주변이 어두워지거나 눈을 찌푸리면 <span class="pop" data-media="eunho-eyes" data-credit="출처: X · © VLAST" data-caption="은호의 능력: 눈을 찌푸리면 눈동자에서 빛이 나요" tabindex="-1" role="button">눈동자에서 빛이 난다</span>.</li>
+            </ul>
+            <!-- Voice clip: fill data-youtube (link or video ID), data-start and data-end (seconds or m:ss).
+                 While data-youtube is empty, no button is shown. -->
+            <div class="voice" data-youtube="" data-start="" data-end="" data-title="은호의 목소리"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hamin -->
+      <div class="member-card" tabindex="0" role="button" aria-label="하민 카드 뒤집기">
+        <div class="card-inner">
+          <div class="card-face card-front">
+            <div class="photo"><span class="ph">H</span><img data-photo="hamin" alt="하민"></div>
+            <div class="card-name">하민<div class="card-role">메인댄서, 리드래퍼, 안무가</div></div>
+          </div>
+          <div class="card-face card-back">
+            <h3>하민 (Hamin)</h3>
+            <dl>
+              <dt>이름</dt><dd>유하민</dd>
+              <dt>생일</dt><dd>11월 1일 (출생 연도 비공개)</dd>
+              <dt>포지션</dt><dd>메인댄서, 리드래퍼, 안무가</dd>
+              <dt>키</dt><dd>185cm</dd>
+              <dt>MBTI</dt><dd>INFJ-A (이전: ISFJ-A)</dd>
+              <dt>상징</dt><dd>까만 고양이, 까만색 하트, 멜론</dd>
+            </dl>
+            <h4>스킬 소개</h4>
+            <ul>
+              <li>입을 벌리거나 생각하면 <span class="pop" data-media="hamin-binary" data-caption="하민의 능력: 입을 벌리거나 생각하면 이진법 숫자가 나와요" tabindex="-1" role="button">이진법 숫자</span>가 나온다.</li>
+              <li><span class="pop" data-media="hamin-copy" data-caption="하민은 다른 멤버의 능력을 가져올 수 있는 유일한 멤버라는 설정이 있어요" tabindex="-1" role="button">다른 멤버의 능력을 가져올 수 있는</span> 유일한 멤버라는 설정이 있다.</li>
+            </ul>
+            <!-- Voice clip: fill data-youtube (link or video ID), data-start and data-end (seconds or m:ss).
+                 While data-youtube is empty, no button is shown. -->
+            <div class="voice" data-youtube="" data-start="" data-end="" data-title="하민의 목소리"></div>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- Member vote (the votes are saved by the Express server) -->
+    <section class="vote" id="vote">
+      <h2>내가 가장 좋아하는 멤버는?</h2>
+      <p class="vote-note">한 명을 골라 투표해 보세요. 투표 결과는 서버에 저장돼요.</p>
+      <div class="vote-buttons" id="voteButtons"></div>
+      <ul class="vote-results" id="voteResults"></ul>
+      <p class="vote-status" id="voteStatus" role="status"></p>
+    </section>
+
+    <section class="did-you-know">
+      <h2>DO YOU KNOW?</h2>
+      <ul>
+        <li>PLAVE라는 이름은 &quot;Play(놀다)&quot;와 프랑스어로 &quot;꿈&quot;을 뜻하는 &quot;R&ecirc;ve&quot;를 합친 것입니다.</li>
+        <li>플레이브가 살고 있는 곳(별)을 ASTERUM(아스테롬)이라고 부르고 거기에는 지구를 TERRA(테라)라고 부른다.</li>
+        <li>이야기 속에서 멤버들은 &quot;카엘룸&quot;이라는 가상 우주에서 온, 잊힌 웹툰 캐릭터입니다. 이들은 &quot;아스테룸&quot;이라는 중간 세계를 통해 지구의 팬들을 만납니다.</li>
+      </ul>
+    </section>
+
+    <p class="credit">
+      멤버 카드: <a href="https://namu.wiki/w/PLAVE" target="_blank" rel="noopener">나무위키(namu.wiki)</a>의 정보를 사용했습니다. 라이선스: CC BY-NC-SA 2.0 KR. 내용은 짧게 다시 썼습니다.<br>
+      &quot;알고 있나요?&quot;: Kpop Profiles(kprofiles.com), Soompi.<br>
+      사진: HYPERDRIVE (Star Trace) 콘셉트 포토, &copy; VLAST.
+    </p>
+  </main>
+
+  <script src="debug.js"></script>
+  <script src="stars.js"></script>
+  <script src="sound.js"></script>
+  <script src="nav.js"></script>
+  <script src="members.js"></script>
+  <script src="vote.js"></script>
+</body>
+</html>

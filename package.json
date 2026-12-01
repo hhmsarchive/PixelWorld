@@ -1,0 +1,17 @@
+{
+  "name": "plaves-world",
+  "version": "1.0.0",
+  "description": "PLAVE World - an interactive fan wiki website with a Node.js and Express server",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
